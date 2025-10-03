@@ -2,6 +2,10 @@
 
 A secure, user-friendly personal finance management application built with vanilla HTML, CSS, and JavaScript. Track your income and expenses with beautiful visualizations and multi-user support.
 
+## Live Demo
+
+- Deployed app: [financial-tracker-tau.vercel.app](https://financial-tracker-tau.vercel.app/)
+
 ## Features
 
 ### 🔐 User Authentication
